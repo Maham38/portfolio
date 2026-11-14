@@ -33,6 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
     "Software Engineering Student.",
     "Full-Stack Web Developer.",
     "Mobile App Developer.",
+    "Machine Learning Enthusiast.",
     "Problem Solver."
   ];
 

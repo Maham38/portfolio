@@ -431,9 +431,11 @@ section {
 /* --- 2. Hero Section --- */
 .hero-wrapper {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1fr;
   gap: 3.5rem;
   align-items: center;
+  justify-items: center;
+  text-align: center;
   min-height: calc(100vh - 11rem);
   padding: 2rem 0;
 }
@@ -441,7 +443,8 @@ section {
 .hero-content {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  max-width: 760px;
 }
 
 .opportunities-badge {
@@ -482,6 +485,7 @@ section {
   min-height: 2.25rem;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
 .typewriter-text {
@@ -497,11 +501,13 @@ section {
   font-size: 1.062rem;
   color: var(--text-secondary);
   max-width: 580px;
-  margin-bottom: 2rem;
+  margin: 0 auto 2rem;
 }
 
 .hero-actions {
   display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 1rem;
   margin-bottom: 2.5rem;
 }
@@ -509,6 +515,7 @@ section {
 .hero-socials {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 1.25rem;
   border-top: 1px solid var(--border);
   width: 100%;
