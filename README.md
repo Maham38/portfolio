@@ -6,7 +6,7 @@ My personal portfolio website, built with plain HTML, CSS and JavaScript. It sho
 
 - **Home**: introduction with a typing effect and quick links
 - **About**: what I work on and a short background
-- **Projects**: BookSwap, PropVision AI, PairPopGame, Movie Review App, Weather App and Calculator, each linked to its repository
+- **Projects**: SnapSort, BookSwap, PropVision AI, PairPopGame, Movie Review App, Weather App and Calculator, each linked to its repository
 - **Education**: BS Software Engineering at COMSATS University Islamabad
 - **Skills**: languages, frameworks, tools and soft skills
 - **Certifications**: Meta Front-End Developer, Software Testing & Automation, CCNA: Introduction to Networks, and more
